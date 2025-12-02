@@ -41,7 +41,7 @@ Host:
 
 | Name           | Type   | Example              | Description   |
 |----------------|--------|----------------------|---------------|
-| code           | Integer | SUCCESS              | 결과 코드      |
+| code           | Integer | 0              | 결과 코드      |
 | message        | String | 회원가입이 완료되었습니다. | 결과 메시지 |
 
 #### Response Example
