@@ -1,0 +1,63 @@
+### 로그인 API
+
+**기능 설명**
+- 아이디 + 비밀번호로 로그인합니다.
+
+---
+
+**기본정보**
+
+```
+POST /cocobuffet/v1/members/signin
+Host:
+
+```
+
+---
+
+### Request
+
+#### Header
+
+
+#### Body
+
+| Name     | Type   | Required | Default Value | Example  | Description       |
+|----------|--------|----------|---------------|----------|-------------------|
+| id       | String | Y        | -             | user001  | 회원 아이디        |
+| password | String | Y        | -             | p@ssword | 비밀번호          |
+
+#### Body Example
+
+```json
+{
+  "id": "user001",
+  "password": "p@ssword"
+}
+```
+
+---
+
+### Response
+
+| Name              | Type   | Example              | Description      |
+|-------------------|--------|----------------------|------------------|
+| code              | Integer | 0              | 결과 코드         |
+| message           | String | 로그인 성공          | 결과 메시지        |
+
+#### Response Example
+
+```json
+{
+  "code": "SUCCESS",
+  "message": "로그인 성공"
+}
+```
+
+---
+
+### Return code
+
+| HTTP Status | code                  | message 예시                 | Description     |
+|------------|-----------------------|------------------------------|-----------------|
+| 200        | 0     | success           | 요청 성공     |
