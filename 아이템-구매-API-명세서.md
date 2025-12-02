@@ -9,7 +9,7 @@
 **기본정보**
 
 ```
-POST /cocobuffet/v1/items/{itemId}/purchase
+POST /cocobuffet/v1/items/purchase
 Host:
 ```
 
