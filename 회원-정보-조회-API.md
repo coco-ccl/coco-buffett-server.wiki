@@ -36,7 +36,7 @@ Host:
 
 📌 data 필드 상세
 
-| Field Name                | Type    | Example                        | Description                          |
+| Name                | Type    | Example                        | Description                          |
 |---------------------------|---------|--------------------------------|--------------------------------------|
 | memberNo                  | Long    | 123                            | 회원 고유 no                          |
 | id                        | String  | user001                        | 로그인 아이디                         |
