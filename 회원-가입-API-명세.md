@@ -1,11 +1,11 @@
-## 회원가입 API
+### 회원가입 API
 
-### 기능 설명
+**기능 설명**
 - 신규 회원을 생성합니다.
 
 ---
 
-### 기본정보
+**기본정보**
 
 ```
 POST /cocobuffet/v1/members/signup
@@ -15,9 +15,9 @@ Host:
 
 ---
 
-## Request
+### Request
 
-### Body
+#### Body
 
 | Name     | Type   | Required | Default Value | Example  | Description     |
 |----------|--------|----------|---------------|----------|-----------------|
@@ -37,7 +37,7 @@ Host:
 
 ---
 
-## Response
+### Response
 
 | Name           | Type   | Example              | Description   |
 |----------------|--------|----------------------|---------------|
@@ -55,7 +55,7 @@ Host:
 
 ---
 
-## Return code
+### Return code
 
 | HTTP Status | code                  | message 예시                 | Description     |
 |------------|-----------------------|------------------------------|-----------------|
