@@ -32,7 +32,7 @@ Host:
 |------------------|----------|-----------|------------------------|
 | code             | Integer  | 0         | 결과 코드              |
 | message          | String   | success   | 결과 메시지            |
-| data             | Array    | -         | 보유 아이템 리스트     |
+| data             | Json Array    | -         | 보유 아이템 리스트     |
 
 📌 data 필드 상세
 | Name                     | Type     | Example        | Description               |
