@@ -17,9 +17,6 @@ Host:
 
 ### Request
 
-#### Header
-
-
 #### Body
 
 | Name     | Type   | Required | Default Value | Example  | Description       |
