@@ -21,7 +21,7 @@ Host:
 
 | Name     | Type   | Required | Default Value | Example  | Description     |
 |----------|--------|----------|---------------|----------|-----------------|
-| id       | String | Y        | -             | user001  | 로그인 아이디   |
+| memberId       | String | Y        | -             | user001  | 로그인 아이디   |
 | password | String | Y        | -             | p@ssword | 비밀번호        |
 | nickname | String | Y        | -             | 홍길동   | 닉네임          |
 
@@ -29,7 +29,7 @@ Host:
 
 ```json
 {
-  "id": "user001",
+  "memberId": "user001",
   "password": "p@ssword",
   "nickname": "홍길동"
 }
