@@ -2,7 +2,7 @@
 
 **기능 설명**
 - 게임 내에서 구매 또는 장착 가능한 모든 아이템 리스트를 조회합니다.
-- 각 아이템의 ID, 종류(type), 색상(color)을 반환합니다.
+- 각 아이템의 ID, 종류(type), 가격, 보유 여부를 반환합니다.
 
 ---
 
@@ -14,6 +14,17 @@ Host:
 ```
 
 ---
+
+### Request
+
+#### Header
+
+| Name          | Type   | Required | Example              | Description            |
+|---------------|--------|----------|----------------------|------------------------|
+| Authorization | String | Y        | Bearer {token}       | 액세스 토큰    |
+
+---
+
 
 ### Response
 
@@ -28,7 +39,8 @@ Host:
 |--------------------------|----------|----------------|---------------------------|
 | itemId       | Long     | 101           | 아이템 ID              |
 | type         | String   | top           | 종류(top/bottom/etc)   |
-| color        | String   | green         | 아이템 색상            |
+| price        | Integer   | green         | 아이템 색상            |
+| is_owned        | Boolean   | green         | 보유 여부            |
 
 #### Response Example
 
