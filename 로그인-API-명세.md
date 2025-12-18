@@ -41,13 +41,22 @@ Host:
 |-------------------|--------|----------------------|------------------|
 | code              | Integer | 0              | 결과 코드         |
 | message           | String | 로그인 성공          | 결과 메시지        |
+| data                       | Object   | -             | 구매 결과 데이터                 |
 
-#### Response Example
+📌 data 필드 상세
+| Name                     | Type     | Example        | Description               |
+|--------------------------|----------|----------------|---------------------------|
+| access_token      | String     | sdfsfs         | 토큰          |
+
+### Response Example
 
 ```json
 {
-  "code": "SUCCESS",
-  "message": "로그인 성공"
+  "code": 0,
+  "message": "success",
+  "data": {
+    "access_token": "123"
+  }
 }
 ```
 
