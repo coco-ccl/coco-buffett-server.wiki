@@ -21,14 +21,14 @@ Host:
 
 | Name     | Type   | Required | Default Value | Example  | Description       |
 |----------|--------|----------|---------------|----------|-------------------|
-| id       | String | Y        | -             | user001  | 회원 아이디        |
+| member_id       | String | Y        | -             | user001  | 회원 아이디        |
 | password | String | Y        | -             | p@ssword | 비밀번호          |
 
 #### Body Example
 
 ```json
 {
-  "id": "user001",
+  "member_id": "user001",
   "password": "p@ssword"
 }
 ```
