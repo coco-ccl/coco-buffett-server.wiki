@@ -8,7 +8,7 @@
 **기본정보**
 
 ```
-GET /cocobuffet/v1/members/{memberId}/stocks
+GET /cocobuffet/v1/members/{member_id}/stocks
 Host:
 ```
 
@@ -20,7 +20,7 @@ Host:
 
 | Name     | Type   | Required | Default Value | Example | Description |
 |----------|--------|----------|---------------|---------|-------------|
-| memberId | Long | Y        | -             | 12345 | 회원 no |
+| member_id | Long | Y        | -             | 12345 | 회원 no |
 
 ---
 
