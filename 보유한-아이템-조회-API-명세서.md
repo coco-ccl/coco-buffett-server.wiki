@@ -2,7 +2,7 @@
 
 **기능 설명**
 - 로그인한 사용자가 보유한 아이템 목록을 조회합니다.
-- 각 아이템의 ID, 종류(type), 색상(color), 보유 수량을 반환합니다.
+- 각 아이템의 ID, 종류(type), 가격, 보유 여부를 반환합니다.
 
 ---
 
@@ -37,9 +37,11 @@ Host:
 📌 data 필드 상세
 | Name                     | Type     | Example        | Description               |
 |--------------------------|----------|----------------|---------------------------|
-| itemId    | Long     | 101       | 아이템 ID              |
-| type      | String   | top       | 아이템 종류            |
-| color     | String   | green     | 아이템 색상            |
+| item_id    | Long     | 101       | 아이템 ID              |
+| type         | String   | top           | 종류(top/bottom/etc)   |
+| price        | Integer   | green         | 아이템 색상            |
+| is_owned        | Boolean   | green         | 보유 여부            |
+
 
 #### Response Example
 
@@ -49,14 +51,18 @@ Host:
   "message": "success",
   "data": [
     {
-      "itemId": 101,
+      "item_id": 101,
       "type": "top",
-      "color": "green"
+      "color": "green",
+      "price": 500,
+      "is_owned": true
     },
     {
-      "itemId": 202,
+      "item_id": 202,
       "type": "bottom",
-      "color": "black"
+      "color": "black",
+      "price": 800,
+      "is_owned": false
     }
   ]
 }
