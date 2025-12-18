@@ -28,13 +28,13 @@ Host:
 
 | Name     | Type   | Required | Default Value | Example | Description       |
 |----------|--------|----------|---------------|---------|-------------------|
-| itemId   | Long   | Y        | -             | 101     | 구매할 아이템 ID  |
+| item_id   | Long   | Y        | -             | 101     | 구매할 아이템 ID  |
 
 #### Body Example
 
 ```json
 {
-  "itemId": 101
+  "item_id": 101
 }
 ```
 
@@ -51,7 +51,7 @@ Host:
 📌 data 필드 상세
 | Name                     | Type     | Example        | Description               |
 |--------------------------|----------|----------------|---------------------------|
-| remainingDeposit      | Long     | 85000         | 구매 후 남은 예치금(원)          |
+| remaining_deposit      | Long     | 85000         | 구매 후 남은 예치금(원)          |
 
 ### Response Example
 
@@ -60,7 +60,7 @@ Host:
   "code": 0,
   "message": "success",
   "data": {
-    "remainingDeposit": 85000
+    "remaining_deposit": 85000
   }
 }
 ```
