@@ -52,12 +52,16 @@ Host:
     {
       "itemId": 101,
       "type": "top",
-      "color": "green"
+      "color": "green",
+      "price": 500,
+      "is_owned": true
     },
     {
       "itemId": 202,
       "type": "bottom",
-      "color": "black"
+      "color": "black",
+      "price": 800,
+      "is_owned": false
     }
   ]
 }
