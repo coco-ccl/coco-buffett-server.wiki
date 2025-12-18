@@ -22,14 +22,12 @@ Host:
 | Name     | Type   | Required | Default Value | Example | Description       |
 |----------|--------|----------|---------------|---------|-------------------|
 | itemId   | Long   | Y        | -             | 101     | 구매할 아이템 ID  |
-| quantity | Integer| Y        | 1             | 1       | 구매 수량         |
 
 #### Body Example
 
 ```json
 {
-  "itemId": 101,
-  "quantity": 1
+  "itemId": 101
 }
 ```
 
