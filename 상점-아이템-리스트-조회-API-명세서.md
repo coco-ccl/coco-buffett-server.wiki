@@ -37,7 +37,7 @@ Host:
 📌 data 필드 상세
 | Name                     | Type     | Example        | Description               |
 |--------------------------|----------|----------------|---------------------------|
-| itemId       | Long     | 101           | 아이템 ID              |
+| item_id       | Long     | 101           | 아이템 ID              |
 | type         | String   | top           | 종류(top/bottom/etc)   |
 | price        | Integer   | green         | 아이템 색상            |
 | is_owned        | Boolean   | green         | 보유 여부            |
@@ -50,14 +50,14 @@ Host:
   "message": "success",
   "data": [
     {
-      "itemId": 101,
+      "item_id": 101,
       "type": "top",
       "color": "green",
       "price": 500,
       "is_owned": true
     },
     {
-      "itemId": 202,
+      "item_id": 202,
       "type": "bottom",
       "color": "black",
       "price": 800,
