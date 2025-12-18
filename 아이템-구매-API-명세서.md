@@ -17,6 +17,13 @@ Host:
 
 ### Request
 
+#### Header
+
+| Name          | Type   | Required | Example              | Description            |
+|---------------|--------|----------|----------------------|------------------------|
+| Authorization | String | Y        | Bearer {token}       | 액세스 토큰    |
+
+
 #### Body
 
 | Name     | Type   | Required | Default Value | Example | Description       |
