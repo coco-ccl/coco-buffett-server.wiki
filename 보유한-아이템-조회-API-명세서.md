@@ -40,8 +40,7 @@ Host:
 | item_id    | Long     | 101       | 아이템 ID              |
 | type         | String   | top           | 종류(top/bottom/etc)   |
 | color        | String   | green         | 아이템 색상            |
-| price        | Integer   | green         | 아이템 색상            |
-| is_owned        | Boolean   | green         | 보유 여부            |
+| price        | Integer   | green         | 아이템 가격            |
 
 
 #### Response Example
@@ -55,15 +54,13 @@ Host:
       "item_id": 101,
       "type": "top",
       "color": "green",
-      "price": 500,
-      "is_owned": true
+      "price": 500
     },
     {
       "item_id": 202,
       "type": "bottom",
       "color": "black",
-      "price": 800,
-      "is_owned": false
+      "price": 800
     }
   ]
 }
