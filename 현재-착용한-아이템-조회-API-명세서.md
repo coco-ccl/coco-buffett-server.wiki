@@ -34,12 +34,14 @@ Host:
 |------------------|----------|-----------|------------------------|
 | code             | Integer  | 0         | 결과 코드              |
 | message          | String   | success   | 결과 메시지            |
-| data             | Json Array    | -         | 착용 아이템 리스트     |
+| data             | Json Array    | -         | 보유 아이템 리스트     |
 
 📌 data 필드 상세
 | Name                     | Type     | Example        | Description               |
 |--------------------------|----------|----------------|---------------------------|
-| itemId    | Long     | 101       | 아이템 ID              |
+| item_id    | Long     | 101       | 아이템 ID              |
+| type         | String   | top           | 종류(top/bottom/etc)   |
+| color        | String   | green         | 아이템 색상            |
 
 #### Response Example
 
@@ -49,10 +51,14 @@ Host:
   "message": "success",
   "data": [
     {
-      "itemId": 101
+      "item_id": 101,
+      "type": "top",
+      "color": "green"
     },
     {
-      "itemId": 202
+      "item_id": 202,
+      "type": "bottom",
+      "color": "black"
     }
   ]
 }
