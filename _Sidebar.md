@@ -10,4 +10,5 @@
         <li><a href="https://github.com/coco-ccl/coco-buffett-server/wiki/%EB%B3%B4%EC%9C%A0%ED%95%9C-%EC%95%84%EC%9D%B4%ED%85%9C-%EC%A1%B0%ED%9A%8C-API-%EB%AA%85%EC%84%B8%EC%84%9C"> 보유한 아이템 리스트 조회</a> </li>
         <li><a href="https://github.com/coco-ccl/coco-buffett-server/wiki/%ED%98%84%EC%9E%AC-%EC%B0%A9%EC%9A%A9%ED%95%9C-%EC%95%84%EC%9D%B4%ED%85%9C-%EC%A1%B0%ED%9A%8C-API-%EB%AA%85%EC%84%B8%EC%84%9C"> 착용한 아이템 리스트 조회</a> </li>
         <li><a href="https://github.com/coco-ccl/coco-buffett-server/wiki/%EC%95%84%EC%9D%B4%ED%85%9C-%EA%B5%AC%EB%A7%A4-API-%EB%AA%85%EC%84%B8%EC%84%9C"> 아이템 구매</a> </li>
+        <li><a href="https://github.com/coco-ccl/coco-buffett-server/wiki/%EC%95%84%EC%9D%B4%ED%85%9C-%EC%B0%A9%EC%9A%A9-API-%EB%AA%85%EC%84%B8%EC%84%9C"> 아이템 착용</a> </li>
     </ul>
