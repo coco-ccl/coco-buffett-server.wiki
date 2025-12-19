@@ -39,7 +39,8 @@ Host:
 |--------------------------|----------|----------------|---------------------------|
 | item_id       | Long     | 101           | 아이템 ID              |
 | type         | String   | top           | 종류(top/bottom/etc)   |
-| price        | Integer   | green         | 아이템 색상            |
+| color         | String   | green           | 아이템 색상   |
+| price        | Integer   | 1000         | 아이템 가격            |
 | is_owned        | Boolean   | green         | 보유 여부            |
 
 #### Response Example
