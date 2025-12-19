@@ -40,8 +40,6 @@ Host:
 | Name                     | Type     | Example        | Description               |
 |--------------------------|----------|----------------|---------------------------|
 | itemId    | Long     | 101       | 아이템 ID              |
-| type      | String   | top       | 아이템 종류            |
-| color     | String   | green     | 아이템 색상            |
 
 #### Response Example
 
@@ -51,14 +49,10 @@ Host:
   "message": "success",
   "data": [
     {
-      "itemId": 101,
-      "type": "top",
-      "color": "green"
+      "itemId": 101
     },
     {
-      "itemId": 202,
-      "type": "bottom",
-      "color": "black"
+      "itemId": 202
     }
   ]
 }
