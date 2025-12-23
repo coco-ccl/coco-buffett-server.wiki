@@ -8,7 +8,7 @@
 **기본정보**
 
 ```
-POST /cocobuffet/v1/items/equip
+POST /cocobuffett/v1/items/equip
 Host:
 ```
 
