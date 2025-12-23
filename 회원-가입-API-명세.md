@@ -8,7 +8,7 @@
 **기본정보**
 
 ```
-POST /cocobuffet/v1/members/signup
+POST /cocobuffett/v1/members/signup
 Host:
 
 ```
