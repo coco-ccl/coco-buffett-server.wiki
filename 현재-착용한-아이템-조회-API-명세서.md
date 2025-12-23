@@ -39,7 +39,7 @@ Host:
 📌 data 필드 상세
 | Name                     | Type     | Example        | Description               |
 |--------------------------|----------|----------------|---------------------------|
-| item_id    | Long     | 101       | 아이템 ID              |
+| item_id    | String     | "101"       | 아이템 ID              |
 | type         | String   | top           | 종류(top/bottom/etc)   |
 | color        | String   | green         | 아이템 색상            |
 
@@ -51,12 +51,12 @@ Host:
   "message": "success",
   "data": [
     {
-      "item_id": 101,
+      "item_id": "101",
       "type": "top",
       "color": "green"
     },
     {
-      "item_id": 202,
+      "item_id": "202",
       "type": "bottom",
       "color": "black"
     }
