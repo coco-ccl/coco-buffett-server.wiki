@@ -9,7 +9,7 @@
 **기본정보**
 
 ```
-GET /cocobuffet/v1/members/me
+GET /cocobuffett/v1/members/me
 Host:
 
 ```
