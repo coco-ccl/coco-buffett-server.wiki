@@ -27,13 +27,13 @@ Host:
 
 | Name     | Type   | Required | Default Value | Example | Description       |
 |----------|--------|----------|---------------|---------|-------------------|
-| item_id   | Long   | Y        | -             | 101     | 착용할 아이템 ID  |
+| item_id   | String   | Y        | -             | "101"     | 착용할 아이템 ID  |
 
 #### Body Example
 
 ```json
 {
-  "item_id": 101
+  "item_id": "101"
 }
 ```
 
