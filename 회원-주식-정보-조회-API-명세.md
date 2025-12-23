@@ -44,6 +44,7 @@ Host:
 | name       | String   | Apple Inc.     | 주식 이름                 |
 | ticker     | String   | AAPL           | 주식 티커                 |
 | quantity   | Integer  | 5              | 보유 수량(주)             |
+| current_price   | Integer  | 50000              | 현재 가격             |
 
 #### Response Example
 
@@ -57,12 +58,14 @@ Host:
       {
         "name": "Apple Inc.",
         "ticker": "AAPL",
-        "quantity": 5
+        "quantity": 5,
+        "current_price": 5000,
       },
       {
         "name": "Tesla Inc.",
         "ticker": "TSLA",
-        "quantity": 2
+        "quantity": 2,
+        "current_price": 5000,
       }
     ]
   }
