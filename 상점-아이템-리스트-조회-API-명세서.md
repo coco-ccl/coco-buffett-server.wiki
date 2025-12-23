@@ -37,7 +37,7 @@ Host:
 📌 data 필드 상세
 | Name                     | Type     | Example        | Description               |
 |--------------------------|----------|----------------|---------------------------|
-| item_id       | String     | 101           | 아이템 ID              |
+| item_id       | String     | "101"           | 아이템 ID              |
 | type         | String   | top           | 종류(top/bottom/etc)   |
 | color         | String   | green           | 아이템 색상   |
 | price        | Integer   | 1000         | 아이템 가격            |
