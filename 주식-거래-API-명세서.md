@@ -9,7 +9,7 @@
 **기본정보**
 
 ```
-POST /cocobuffet/v1/stocks/trade
+POST /cocobuffett/v1/stocks/trade
 Host:
 ```
 
