@@ -8,7 +8,7 @@
 **기본정보**
 
 ```
-GET /cocobuffet/v1/members/{member_id}/stocks
+GET /cocobuffett/v1/members/{member_id}/stocks
 Host:
 ```
 
