@@ -30,7 +30,6 @@ Host:
 | ticker    | String  | Y        | -             | AAPL    | 거래할 주식 티커                   |
 | tradeType | String  | Y        | -             | BUY     | 거래 유형(BUY: 매수, SELL: 매도)   |
 | quantity  | Integer | Y        | -             | 3       | 거래 수량(주)                      |
-| price     | Long    | Y        | -             | 195000  | 거래 단가(원)                      |
 
 #### Body Example
 
@@ -38,8 +37,7 @@ Host:
 {
   "ticker": "AAPL",
   "tradeType": "BUY",
-  "quantity": 3,
-  "price": 195000
+  "quantity": 3
 }
 ```
 
