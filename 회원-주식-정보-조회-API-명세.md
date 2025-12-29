@@ -20,7 +20,7 @@ Host:
 
 | Name     | Type   | Required | Default Value | Example | Description |
 |----------|--------|----------|---------------|---------|-------------|
-| member_id | Long | Y        | -             | 12345 | 회원 no |
+| member_id | String | Y        | -             | 12345 | 회원 id |
 
 ---
 
