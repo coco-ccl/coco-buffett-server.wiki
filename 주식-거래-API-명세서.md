@@ -28,7 +28,7 @@ Host:
 | Name      | Type    | Required | Default Value | Example | Description                        |
 |-----------|---------|----------|---------------|---------|------------------------------------|
 | ticker    | String  | Y        | -             | AAPL    | 거래할 주식 티커                   |
-| tradeType | String  | Y        | -             | BUY     | 거래 유형(BUY: 매수, SELL: 매도)   |
+| trade_type | String  | Y        | -             | BUY     | 거래 유형(BUY: 매수, SELL: 매도)   |
 | quantity  | Integer | Y        | -             | 3       | 거래 수량(주)                      |
 
 #### Body Example
@@ -36,7 +36,7 @@ Host:
 ```json
 {
   "ticker": "AAPL",
-  "tradeType": "BUY",
+  "trade_type": "BUY",
   "quantity": 3
 }
 ```
